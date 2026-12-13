@@ -4,7 +4,7 @@
 
 ## Publication contract
 
-Use the exact tag `vVERSION` and matching file names, with a version such as `1.0.0-beta.12`:
+Use the exact tag `vVERSION` and matching file names, with the exact approved release version:
 
 - `Ring-Windows-Notifier-Setup-VERSION-x64.exe` — a **real Windows-built NSIS Setup EXE**, not copied Program Files contents and not a source ZIP.
 - `RELEASE-MANIFEST-vVERSION.json` — exact version, application identity, installer size, SHA-256 and signing policy.
@@ -36,6 +36,6 @@ Additional assets are not approved automatically. The first public beta is an **
 3. Review, approve and publish to the [official Releases page](https://github.com/DanologyUK/Ring-Windows-Notifier/releases) only after the owner signs off.
 4. Independently inspect the published asset bytes and GitHub URLs before marking the public updater operational.
 
-**Current limitations:** The existing beta.11 backup-restored client is not evidence of a genuine NSIS installation. The newer beta.12 source has a fail-closed legacy-registration guard, but there is no approved migration or native Windows acceptance yet. The public install path is intentionally disabled until those gates pass.
+**Current limitations:** No public binary or public automatic installation has been approved. The exact candidate must demonstrate genuine installation and recovery, actual motion and doorbell notification delivery, healthy Live View continuity when a doorbell press follows motion, and correct microphone release when the alert changes. A successful simulated test or private build alone is not physical acceptance. The public install path remains disabled until the relevant gates pass.
 
 Ring Windows Notifier is unofficial, unaffiliated with Ring/Amazon, and not suitable as a guaranteed security alarm.
