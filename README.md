@@ -2,7 +2,7 @@
 
 **Windows desktop companion for Ring doorbells and cameras — public release preparation.**
 
-> **Public beta launch target (22 November 2026):** The project is prioritising an installable `v1.0.0-beta.12` Windows x64 **pre-release**, then fixing disclosed noncritical beta defects forward. The current [release checklist and known issues](https://github.com/DanologyUK/Ring-Windows-Notifier/issues/2) tracks the remaining publication steps. **An installer has not yet been published.** Do not use a GitHub source ZIP or private source checkpoint as an installer. The public automatic-install update path remains disabled until it is independently verified.
+> **Public beta preparation:** The project is prioritising its first installable Windows x64 pre-release, with notification reliability, Live View handover, camera audio, Talk and installation safety as the immediate priorities. No public installer is approved yet. See the [public release gate](PUBLIC-BETA-RELEASE-GATE.md) for the acceptance requirements.
 
 > **Download status: NOT YET RELEASED.** There is currently no approved public Windows installer, portable executable, or in-app public update available. The Releases page is intentionally empty until the installer, security checks, and update path have passed acceptance. Do not treat GitHub's automatically generated “Source code (zip)” as an installable Windows update.
 
@@ -13,7 +13,7 @@
 - Support multi-monitor setups and a Stream Deck-triggered manual Live View.
 - Offer an Update Manager designed to verify new versions and preserve user settings.
 
-Feature support and delivery reliability must still be verified against the released Windows build and actual Ring hardware. This is an independent, unofficial project and is **not affiliated with, endorsed by, or supported by Ring or Amazon**.
+Feature support and delivery reliability must still be verified against the released Windows build and actual Ring hardware. Ring account and device capabilities vary; optional cloud history, snapshot and smart-alert functions may depend on a subscription. Subscription-free compatibility has not yet been established. This is an independent, unofficial project and is **not affiliated with, endorsed by, or supported by Ring or Amazon**.
 
 ## Releases and updates
 
