@@ -1,6 +1,6 @@
 # Public Windows beta release gate
 
-**Status: HOLD — no Windows binary has been approved or published.** This document is a release checklist, not a release announcement. It provides the acceptance contract for the first public beta and subsequent in-app updates.
+**Status: v1.0.8-beta.5 staged as a private release draft — publication pending final acceptance decision.** This document is a release checklist, not a release announcement. The owner approved a manual-download public pre-release profile on 13 December 2026. This does not approve automatic installation or certify outstanding physical tests.
 
 ## Publication contract
 
@@ -14,7 +14,11 @@ The owner public verification key must be independently approved and compiled in
 
 Additional assets are not approved automatically. The first public beta is an **installer-only** release profile until the exact release builder and verifier approve another profile. Do not upload internal diagnostic archives, logs, credentials, private keys, or unreviewed source snapshots.
 
-## Required independent evidence before publishing
+## Manual-download beta and automatic-update acceptance
+
+The manual-download beta is explicitly distinct from an automatic-update release. Two sequential in-app update trials are required before automatic public installation is enabled, not before a manual-download pre-release. For the manual beta, outstanding native checks must either pass or be specifically accepted as known limitations by the owner before publication, with accurate release notes. This does not waive security, provenance, exact asset identity, privacy or signing checks. The full native and update acceptance contract remains required for automatic installation and stable release.
+
+## Required independent evidence before publishing (or explicitly deferred native checks for manual beta)
 
 - [ ] Exact source commit/tag, clean working tree and build provenance recorded; no secrets, credentials or private camera data in the release.
 - [ ] The Windows x64 NSIS installer is built from that exact candidate, then identified by full SHA-256 and file length.
@@ -22,20 +26,28 @@ Additional assets are not approved automatically. The first public beta is an **
 - [ ] Genuine Installed Apps registration, Start menu entries and **real NSIS uninstall** work. A copied portable/backup-restored app plus a manually created registry entry does **not** satisfy this check.
 - [ ] Migration from any older or backup-restored installation is supervised, prevents duplicate uninstall registrations, preserves user settings and supports rollback.
 - [ ] A previously cancelled or ambiguous installer handoff is independently reconciled; no deleting an update receipt merely to make a gate pass.
-- [ ] The same three release assets pass the app's independent offline Ed25519 bundle verification; verify the *exact uploaded bytes* once staged.
+- [x] For v1.0.8-beta.5, the three assets were independently checked against the approved Ed25519 key and installer hash; all three GitHub draft asset SHA-256 digests and sizes match.
 - [ ] The Windows security/publisher review, file-integrity checks, and installed-app readiness checks pass with the actual binary.
 - [ ] End-to-end Windows test demonstrates motion and doorbell events, Live View, camera audio, push-to-talk where supported, tray interactions and monitor selection after install.
-- [ ] First user-approved in-app GitHub update verifies consent, exact download hash, idle/backup handoff, restart, settings preservation and recovery. Repeat with a **second sequential version**.
+- [ ] **Automatic-update enablement only:** First user-approved in-app GitHub update verifies consent, exact download hash, idle/backup handoff, restart, settings preservation and recovery. Repeat with a **second sequential version**. Deferred for the approved manual-download beta; automatic installation remains disabled.
 - [ ] Release notes contain real known issues, Windows requirements, checksum and publisher guidance.
 - [ ] Owner explicitly approves publication of these exact binary and manifest SHA-256 values. No automated push, scheduled job or draft PR implies approval.
 
+## v1.0.8-beta.5 staged asset identity
+
+- Setup: `8f69f17c4e6d4b7ff621b06b88edc57adaced8cbc59249a47075191fe8d1aa56` (116176603 bytes)
+- Manifest: `db9bb7e3716b27a6494988017e3782ba3e019f12d3d7cf860a4d37a7ef11061b` (722 bytes)
+- Signature: `8175a03581ff1b4a88fde4bb536d018ac97394bef6d3f9b23f2850dc1a71f5fe` (220 bytes)
+
+The installer is Authenticode unsigned. Independent clean installation, genuine uninstall, rollback, earlier ambiguous update receipt reconciliation and detailed native alert/audio/monitor evidence remain outstanding. The owner reported a successful upgrade, saved settings and physical motion-to-doorbell test. Publication remains pending the explicit final decision; no automatic updater activation is authorised.
+
 ## How to stage a release
 
-1. Keep the Windows installer and manifest **private** until all checks above pass. Draft GitHub Releases are not a substitute for verification.
+1. Keep the Windows installer and manifest **private** until the applicable checks pass and any manual-beta native-test deferrals are explicitly accepted. Draft GitHub Releases are not a substitute for verification.
 2. Record the exact planned tag and three asset names and compare them against the source-bound contract.
 3. Review, approve and publish to the [official Releases page](https://github.com/DanologyUK/Ring-Windows-Notifier/releases) only after the owner signs off.
 4. Independently inspect the published asset bytes and GitHub URLs before marking the public updater operational.
 
-**Current limitations:** No public binary or public automatic installation has been approved. The exact candidate must demonstrate genuine installation and recovery, actual motion and doorbell notification delivery, healthy Live View continuity when a doorbell press follows motion, and correct microphone release when the alert changes. A successful simulated test or private build alone is not physical acceptance. The public install path remains disabled until the relevant gates pass.
+**Current limitations:** The v1.0.8-beta.5 draft has not been published. Public automatic installation has not been approved. Native evidence includes genuine installation and recovery, actual motion and doorbell notification delivery, healthy Live View continuity when a doorbell press follows motion, and correct microphone release when the alert changes. Owner-reported successful upgrade and physical testing are recorded separately from independent diagnostics. A successful simulated test or private build alone is not physical acceptance. The public install path remains disabled until the relevant gates pass.
 
 Ring Windows Notifier is unofficial, unaffiliated with Ring/Amazon, and not suitable as a guaranteed security alarm.
