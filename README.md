@@ -4,9 +4,9 @@
 
 ## Download the public beta
 
-**[v1.0.8-beta.5 — Windows x64 public pre-release](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.8-beta.5)** · Published 13 December 2026.
+**[v1.0.9-beta.4 — Windows x64 public pre-release](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.9-beta.4)** · Published 19 December 2026.
 
-[Download the Windows Setup EXE](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/download/v1.0.8-beta.5/Ring-Windows-Notifier-Setup-1.0.8-beta.5-x64.exe) (116.18 MB). Read the release notes and [installation guide](INSTALLATION.md) before installing. The release manifest is Ed25519-authenticated; the EXE is not Authenticode signed and Windows may warn about it. Do not bypass security warnings. This is beta software distributed by manual download, not a stable release or an approved automatic update.
+[Download the Windows Setup EXE](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/download/v1.0.9-beta.4/Ring-Windows-Notifier-Setup-1.0.9-beta.4-x64.exe) (117.16 MB). Read the release notes and [installation guide](INSTALLATION.md) before installing. The release manifest is Ed25519-authenticated; the EXE is not Authenticode signed and Windows may warn about it. Do not bypass security warnings. This is beta software distributed by manual download, not a stable release or an approved automatic update.
 
 ## What the application is intended to do
 
@@ -30,7 +30,7 @@ See the [installation and checksum guide](INSTALLATION.md) and [public release h
 
 ## Release-readiness requirements
 
-The owner approved this exact manual-download beta with documented limitations. Automated regression tests, malware scanning and manifest verification passed; the owner reported a successful upgrade and physical motion/doorbell Live View test. Independent clean installation, uninstall, rollback, broader hardware and subscription-free compatibility and detailed native acceptance remain outstanding. Automatic installation and stable release remain subject to their separate full acceptance criteria. See the [release gate](PUBLIC-BETA-RELEASE-GATE.md).
+The owner approved this exact manual-download beta with documented limitations. Recorded automated regression, packaged-runtime, production dependency audit, malware scan and owner manifest verification passed. The owner installed and exercised this exact candidate; native motion and doorbell callbacks and Live View evidence were observed. Audible alert, click behaviour and event-exact push/phone correlation remain incompletely verified. Independent clean installation, uninstall, rollback, broader hardware and subscription-free compatibility and detailed native acceptance remain outstanding. Automatic installation and stable release remain subject to their separate full acceptance criteria. See the [release gate](PUBLIC-BETA-RELEASE-GATE.md).
 
 **Do not rely on Ring Windows Notifier as a guaranteed security alarm or emergency-monitoring service.** Device notifications and live video depend on third-party services, internet connectivity, authentication, and hardware.
 
