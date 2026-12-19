@@ -2,6 +2,8 @@
 
 **Windows desktop companion for Ring doorbells and cameras.**
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20Development-FFDD00?logo=buymeacoffee&logoColor=000000&style=for-the-badge)](https://buymeacoffee.com/danologyuk)
+
 ## Download the public beta
 
 **[v1.0.9-beta.4 — Windows x64 public pre-release](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.9-beta.4)** · Published 19 December 2026.
@@ -33,6 +35,10 @@ See the [installation and checksum guide](INSTALLATION.md) and [public release h
 The owner approved this exact manual-download beta with documented limitations. Recorded automated regression, packaged-runtime, production dependency audit, malware scan and owner manifest verification passed. The owner installed and exercised this exact candidate; native motion and doorbell callbacks and Live View evidence were observed. Audible alert, click behaviour and event-exact push/phone correlation remain incompletely verified. Independent clean installation, uninstall, rollback, broader hardware and subscription-free compatibility and detailed native acceptance remain outstanding. Automatic installation and stable release remain subject to their separate full acceptance criteria. See the [release gate](PUBLIC-BETA-RELEASE-GATE.md).
 
 **Do not rely on Ring Windows Notifier as a guaranteed security alarm or emergency-monitoring service.** Device notifications and live video depend on third-party services, internet connectivity, authentication, and hardware.
+
+## Support development
+
+If Ring Windows Notifier is useful to you and you would like to support ongoing development, testing and improvements, you can [buy DanologyUK a coffee](https://buymeacoffee.com/danologyuk). Contributions are entirely voluntary and do not unlock features or affect access to the application. Thank you for your support!
 
 ## Support and security
 
