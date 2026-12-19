@@ -1,6 +1,6 @@
 # Installation and update verification
 
-> **Public beta available:** [v1.0.8-beta.5](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.8-beta.5), Windows x64, manual download only. The EXE is Authenticode unsigned. Independent clean installation, uninstall and rollback acceptance remains outstanding; read the release notes before installing.
+> **Public beta available:** [v1.0.9-beta.4](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.9-beta.4), Windows x64, manual download only. The EXE is Authenticode unsigned. Independent clean installation, uninstall and rollback acceptance remains outstanding; read the release notes before installing.
 
 ## Download and verify the public beta
 
@@ -13,7 +13,7 @@
    ```powershell
    Get-FileHash -Algorithm SHA256 -LiteralPath "C:\Path\To\Ring-Windows-Notifier-Setup-VERSION-x64.exe"
    ```
-   For v1.0.8-beta.5, the expected installer SHA-256 is `8f69f17c4e6d4b7ff621b06b88edc57adaced8cbc59249a47075191fe8d1aa56`. Compare it against the manifest's exact installer checksum. **Stop if the values differ.** A checksum copied from the same download page alone does not authenticate the publisher; the app's trusted public key must independently authenticate the detached Ed25519 signature over the manifest.
+   For v1.0.9-beta.4, the expected installer SHA-256 is `fb92036a7ad042ae128bcd40c5c5a06db70c8abeecec44db7b5962b03a923675`. Compare it against the manifest's exact installer checksum. **Stop if the values differ.** A checksum copied from the same download page alone does not authenticate the publisher; the app's trusted public key must independently authenticate the detached Ed25519 signature over the manifest.
 4. The Ed25519 signature authenticates the release manifest, **not the Windows EXE with Authenticode**. If release notes claim Windows code signing, independently check the Windows Authenticode publisher and certificate. Don't bypass antivirus, Windows SmartScreen or other security warnings to force installation.
 5. Read the version's Windows requirements and known issues. An approved machine-wide Setup should install program files into `C:\Program Files\Ring Windows Notifier`. Application settings and saved sign-in material live separately in the user's AppData; that is not an extra program installation.
 6. If you have a backup-restored or older installation, follow the release's documented supervised migration instructions. Do **not** uninstall an existing working copy, delete private configuration files or remove an update receipt simply to bypass a safety check.
