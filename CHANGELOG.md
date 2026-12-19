@@ -1,5 +1,16 @@
 # Public release history
 
+## v1.0.9-beta.4 — 19 December 2026
+
+[Public pre-release and downloads](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.9-beta.4) — Windows x64, manual download only.
+
+- Improved responsive dashboard, wider camera overview and better use of available window space; latest alerts and quick actions alongside monitoring on wide displays.
+- Improved visibility of saved popup placement and notification delivery evidence; continued motion, doorbell, Live View and connection reliability work.
+- Recorded automated regression, packaged-runtime, production dependency audit and malware scan checks passed. Owner installed and exercised the exact candidate; native motion/doorbell callbacks and Live View evidence were observed.
+- Owner Ed25519-authenticated manifest verified; GitHub draft and published asset digests match. Windows installer remains Authenticode unsigned. Independent clean installation, uninstall, rollback, native audible alert/click, event-exact push correlation and broader hardware compatibility remain outstanding. Automatic public installation remains disabled.
+
+Installer SHA-256: `fb92036a7ad042ae128bcd40c5c5a06db70c8abeecec44db7b5962b03a923675`.
+
 ## v1.0.8-beta.5 — 13 December 2026
 
 [Public pre-release and downloads](https://github.com/DanologyUK/Ring-Windows-Notifier/releases/tag/v1.0.8-beta.5) — Windows x64, manual download only.
